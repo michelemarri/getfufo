@@ -1,0 +1,32 @@
+name: Something doesn't work
+description: A Mac that sleeps when it should not, a crash, anything that surprised you.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw. Screenshots help, but issues are public, so check what else is in them.
+    validations:
+      required: true
+  - type: input
+    id: fufo
+    attributes:
+      label: Version of Fufo
+      description: At the bottom of the sidebar in Fufo's settings.
+      placeholder: "0.10.3"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Version of macOS
+      description: Apple menu, About This Mac.
+      placeholder: "27.3"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Which Mac is it?
+      description: For example a MacBook Air with a closed lid, or a Mac mini. Leave it empty if it does not matter.

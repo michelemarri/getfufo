@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions about Fufo
+    url: https://getfufo.app/#questions
+    about: What it needs, how the lid and the timer work, what it sends.
