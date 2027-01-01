@@ -4,7 +4,7 @@
 
 Fufo is a free Mac app that keeps your Mac awake from the menu bar: with one click, on a timer, until sunset, or while an app or a download is running.
 
-**[Download Fufo 0.10.3](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
+**[Download Fufo 0.11.5](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
 
 Free. Needs macOS 26 or later and a Mac with Apple silicon.
 

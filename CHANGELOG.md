@@ -1,5 +1,13 @@
 # What's new in Fufo
 
+## 0.11.5
+
+- Fufo can keep your Mac awake while Claude Code works, and let it rest when it is done or waiting for you. Turn it on in the settings, under Behavior.
+- If you let the display switch off, the settings tell you when the Mac locks.
+- Fufo no longer starts the screen saver.
+- If connecting or disconnecting the charger could put your Mac to sleep with the lid closed, the owl gets a yellow triangle, and a notification tells you once. The panel and the settings say why, with a button to allow Fufo to prevent it.
+- The panel has a wide Settings button, with Quit next to it.
+
 ## 0.10.3
 
 - The pages in the settings have new icons, and the open one is in color.
