@@ -2,9 +2,9 @@
 
 # Fufo: keep your Mac awake from the menu bar
 
-Fufo is a free Mac app that keeps your Mac awake from the menu bar: with one click, on a timer, until sunset, or while an app or a download is running.
+Fufo is a free Mac app that keeps your Mac awake from the menu bar: with no limit, on a timer, until sunset, or while an app or a download is running.
 
-**[Download Fufo 0.11.7](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
+**[Download Fufo 0.11.8](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
 
 Free. Needs macOS 26 or later and a Mac with Apple silicon.
 
@@ -12,7 +12,7 @@ Free. Needs macOS 26 or later and a Mac with Apple silicon.
 
 ## Awake for exactly as long as the job takes
 
-- **One click.** The owl opens its eyes and your Mac stays awake.
+- **One right-click.** The owl opens its eyes and your Mac stays awake.
 - **Or a timer,** from one minute to a whole day.
 - **Or until** something happens.
 - **Even with the lid closed.** It still sleeps if it overheats or the battery drops to 10%.
@@ -49,7 +49,7 @@ Download the file, open it, and drag Fufo into your Applications folder. The app
 
 ### What does a click on the owl do?
 
-A click keeps the Mac awake, another lets it rest. A right-click opens the panel, where you choose for how long. If you would rather open the panel with a plain click, swap the two in the settings.
+A click opens the panel, where you choose for how long. A right-click keeps the Mac awake with no limit, another lets it rest. If you would rather keep it awake with a plain click, swap the two in the settings.
 
 ### Does it work with the lid closed?
 

@@ -1,5 +1,9 @@
 # What's new in Fufo
 
+## 0.11.8
+
+- A click on the owl now opens the panel, and a right-click keeps your Mac awake or lets it rest. You can swap the two in General, in the settings.
+
 ## 0.11.7
 
 - You can write to us from the app: a problem, an idea or anything else, with a screenshot if it helps. It's at the bottom of General, in the settings.
