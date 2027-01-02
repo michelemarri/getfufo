@@ -1,5 +1,9 @@
 # What's new in Fufo
 
+## 0.11.7
+
+- You can write to us from the app: a problem, an idea or anything else, with a screenshot if it helps. It's at the bottom of General, in the settings.
+
 ## 0.11.5
 
 - Fufo can keep your Mac awake while Claude Code works, and let it rest when it is done or waiting for you. Turn it on in the settings, under Behavior.

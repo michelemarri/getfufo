@@ -4,27 +4,32 @@
 
 Fufo is a free Mac app that keeps your Mac awake from the menu bar: with one click, on a timer, until sunset, or while an app or a download is running.
 
-**[Download Fufo 0.11.5](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
+**[Download Fufo 0.11.7](https://getfufo.app/download)** · [getfufo.app](https://getfufo.app/) · [What's new](CHANGELOG.md)
 
 Free. Needs macOS 26 or later and a Mac with Apple silicon.
 
 <img src="panel.png" width="420" alt="The Fufo panel under the menu bar: a timer, the saved durations and the switch to stay awake with the lid closed.">
 
-## What it does
+## Awake for exactly as long as the job takes
 
-- **One click.** Click the owl and its eyes open. Your Mac and its screen stay on until you click again.
-- **Or a timer.** From one minute to a whole day. Stretch it or cut it short while it runs, and save the durations you use most.
-- **Or until something happens.** Until sunset or sunrise, while an app is open, or while a file is still downloading. Then the Mac goes back to resting.
-- **Even with the lid closed.** Close your MacBook and the work goes on. It still sleeps if it overheats or the battery drops to 10%.
+- **One click.** The owl opens its eyes and your Mac stays awake.
+- **Or a timer,** from one minute to a whole day.
+- **Or until** something happens.
+- **Even with the lid closed.** It still sleeps if it overheats or the battery drops to 10%.
 
-## How it behaves
+## Small, native and out of your way
 
-- **See how long is left.** The time remaining can sit next to the owl, always or only in the last minutes.
-- **Nothing to sign up for.** No account. No ads. Nothing that says who you are.
-- **The owl tells you.** Eyes closed, the Mac can rest. Eyes open, it stays awake. Pick your owl from five.
-- **In your language.** Fufo follows the language of macOS, or the one you choose in its settings.
-- **A word when things change.** A notification says that the Mac stays awake and until when. When time is up, it says why.
-- **Keeps itself up to date.** Fufo looks for a new version once a day, tells you, and installs it when you click. You can switch that off.
+- **See how long is left,** right next to the owl.
+- **Nothing to sign up for.** Free. No ads. No account. Nothing that says who you are.
+- **Pick your owl** from five. Eyes open, the Mac is awake.
+- **A word when things change.** Until when it stays awake, and why it stopped.
+- **In your language,** the one of your Mac or the one you choose.
+- **Always up to date.** It looks once a day and installs when you click.
+
+## Screen on, or just the Mac
+
+- **Mac and screen.** Nothing dims and nothing locks. For reading, presenting, or keeping an eye on a long build.
+- **Just the Mac.** Let the display switch off while the Mac keeps working. For downloads, renders and backups.
 
 If you are looking for an alternative to Amphetamine, KeepingYouAwake or Caffeine: Fufo keeps to one thing. It keeps your Mac awake for as long as you need, then lets it rest.
 
